@@ -11,5 +11,5 @@ Finding your license info is easy. Simply do the following below:
 3. Click on 'License: Activate' on the bottom of the program.
 > ![](https://i.imgur.com/BsIPjol.png)
 
-4. License info should be down the bottom of the form. (The key provided down below is no longer valid)
+4. License info should be down the bottom of the form. `(The key provided down below is no longer valid)`
 > ![](https://i.imgur.com/PGkFjwA.png)
