@@ -1,4 +1,7 @@
 Enabling kiosk mode is easy, you don't even need to login. Simply do the following below:
+
+#### (Provided screenshots as of 17/01/2020 11:36 PM)
+
 1. Open the program.
 > ![](https://i.imgur.com/UDsrtrz.png)
 
