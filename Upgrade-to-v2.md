@@ -1,0 +1,1 @@
+When we release v2 if you had owned v1 you would be able to upgrade for free.
